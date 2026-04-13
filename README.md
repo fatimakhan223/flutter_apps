@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # second_app
+=======
+# first_app
+>>>>>>> bae16b14473630397623db1f8e48d57434974393
 
 A new Flutter project.
 

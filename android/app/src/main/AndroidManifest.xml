@@ -1,9 +1,15 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
+<<<<<<< HEAD
         android:label="second_app"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         
+=======
+        android:label="first_app"
+        android:name="${applicationName}"
+        android:icon="@mipmap/ic_launcher">
+>>>>>>> bae16b14473630397623db1f8e48d57434974393
         <activity
             android:name=".MainActivity"
             android:exported="true"
